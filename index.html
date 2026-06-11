@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Componentes PC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TechStore</div>
+        <nav>
+            <button id="btn-login">Iniciar Sesión</button>
+            <button id="btn-cart">Carrito (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Catálogo de Componentes</h2>
+        <div id="product-list" class="grid-container"></div>
+    </main>
+
+    <!-- Modal Login -->
+    <div id="modal-login" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-login">&times;</span>
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit">Entrar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Carrito -->
+    <div id="modal-cart" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-cart">&times;</span>
+            <h2>Tu Carrito</h2>
+            <ul id="cart-items"></ul>
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <button id="btn-checkout">Comprar (Guardar en BD)</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
